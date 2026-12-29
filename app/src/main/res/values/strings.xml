@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Entdecken 500m</string>
+    <string name="tab_map">Karte</string>
+    <string name="tab_list">Liste</string>
+    <string name="filter_all">Alle</string>
+    <string name="radius_250">250 m</string>
+    <string name="radius_500">500 m</string>
+    <string name="radius_1000">1 km</string>
+    <string name="status_waiting_gps">Suche aktuellen Standort…</string>
+    <string name="status_loading_pois">Lade Orte im Umkreis von %1$s…</string>
+    <string name="status_found_summary">%1$d Orte im Umkreis von %2$s</string>
+    <string name="status_demo_prefix">Beispielort Bamberg</string>
+    <string name="action_refresh">Aktualisieren</string>
+    <string name="action_my_location">Auf Standort zentrieren</string>
+    <string name="action_open_google_maps">In Google Maps öffnen</string>
+    <string name="action_route_google_maps">Route in Google Maps</string>
+    <string name="action_show_google_maps">Auf Google Maps</string>
+    <string name="action_wikipedia">Wikipedia</string>
+    <string name="action_website">Website</string>
+    <string name="action_retry">Erneut versuchen</string>
+    <string name="action_open_settings">Einstellungen öffnen</string>
+    <string name="action_try_demo">Beispielort testen (Bamberg)</string>
+    <string name="perm_title">Standortzugriff erforderlich</string>
+    <string name="perm_message">Damit dir Sehenswürdigkeiten, Museen, Cafés, Restaurants, historische Gebäude und Brücken im Umkreis von 500 m angezeigt werden können, benötigt die App deinen Standort.\n\nÖffne bei dauerhafter Ablehnung: Einstellungen → Apps → Entdecken 500m → Berechtigungen → Standort.</string>
+    <string name="gps_off_title">GPS / Standort ist deaktiviert</string>
+    <string name="gps_off_message">Bitte aktiviere die Standortdienste auf deinem Gerät, damit deine Position ermittelt werden kann.</string>
+    <string name="error_title">Orte konnten nicht geladen werden</string>
+    <string name="empty_title">Keine Treffer in diesem Filter</string>
+    <string name="empty_message">Versuche einen größeren Suchradius (z. B. 1 km) oder wähle oben „Alle“ aus.</string>
+    <string name="map_attribution_hint">Karte: OpenStreetMap · Navigation: Google Maps</string>
+</resources>
