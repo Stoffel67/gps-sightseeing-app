@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camping-Finder</string>
+    <string name="tab_map">Karte</string>
+    <string name="tab_list">Liste</string>
+    <string name="filter_all">Alle</string>
+    <string name="radius_60">60 km</string>
+    <string name="radius_120">120 km</string>
+    <string name="radius_180">180 km</string>
+    <string name="status_waiting_gps">GPS wird gesucht oder Standort eingeben…</string>
+    <string name="status_loading">Suche Campingplätze im Umkreis von %1$d km…</string>
+    <string name="location_chip_placeholder">Standort wählen / eingeben</string>
+    <string name="location_sheet_title">Standort wählen</string>
+    <string name="location_input_hint">Stadt, PLZ, Adresse oder Koordinaten</string>
+    <string name="location_input_helper">Tipp: Auch Koordinaten wie 48.1351, 11.5820 möglich – oder lange auf die Karte tippen.</string>
+    <string name="action_search">Suchen</string>
+    <string name="action_use_gps">Meinen GPS-Standort verwenden</string>
+    <string name="action_enter_location">Standort eingeben</string>
+    <string name="action_refresh">Aktualisieren</string>
+    <string name="action_my_location">Auf Standort zentrieren</string>
+    <string name="action_open_google_maps">In Google Maps öffnen</string>
+    <string name="action_route_google_maps">Route in Google Maps</string>
+    <string name="action_show_google_maps">Auf Google Maps</string>
+    <string name="action_wikipedia">Wikipedia</string>
+    <string name="action_website">Website</string>
+    <string name="action_retry">Erneut versuchen</string>
+    <string name="action_open_settings">Einstellungen öffnen</string>
+    <string name="perm_title">Standortzugriff oder manuelle Eingabe</string>
+    <string name="perm_message">Erlaube den GPS-Zugriff, um Campingplätze rund um deinen aktuellen Standort zu finden – oder gib einfach selbst eine Stadt, PLZ oder Adresse ein.</string>
+    <string name="gps_off_title">GPS / Standort ist deaktiviert</string>
+    <string name="gps_off_message">Aktiviere die Standortdienste auf deinem Gerät oder gib deinen gewünschten Suchort einfach manuell ein.</string>
+    <string name="error_title">Campingplätze konnten nicht geladen werden</string>
+    <string name="empty_title">Keine Treffer in diesem Filter</string>
+    <string name="empty_message">Wähle oben „Alle“, entferne Ausstattungsfilter oder erhöhe den Suchradius auf 120 km / 180 km.</string>
+    <string name="map_attribution_hint">Karte: OSM · Lange tippen setzt Suchort · Route: Google Maps</string>
+</resources>
